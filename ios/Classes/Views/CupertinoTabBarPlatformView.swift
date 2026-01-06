@@ -170,6 +170,7 @@ class CupertinoTabBarPlatformView: NSObject, FlutterPlatformView, UITabBarDelega
         
         self.hostingController = hc
         self.container.addSubview(hc.view)
+        hc.view.isUserInteractionEnabled = true
         hc.view.translatesAutoresizingMaskIntoConstraints = false
         NSLayoutConstraint.activate([
             hc.view.topAnchor.constraint(equalTo: container.topAnchor),
@@ -419,10 +420,14 @@ class CupertinoTabBarPlatformView: NSObject, FlutterPlatformView, UITabBarDelega
       vm.searchSymbol = searchSymbol
   }
   
-  private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
-       if #available(iOS 16.0, *), let vm = self.viewModel as? CupertinoTabBarViewModel {
-           switch call.method {
-           case "setItems":
+    private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
+        if #available(iOS 16.0, *), let vm = self.viewModel as? CupertinoTabBarViewModel {
+            switch call.method {
+            case "getIntrinsicSize":
+                // For SwiftUI bars, we typically use 50pt height. 
+                // We could measure, but for simplicity returning a reasonable default.
+                result(["width": Double(self.container.bounds.width), "height": 50.0])
+            case "setItems":
                if let args = call.arguments as? [String: Any] {
                    // Extraction (repeated logic - ideally refactored)
                     let labels = (args["labels"] as? [String]) ?? []
