@@ -20,6 +20,7 @@
 
 /* Begin PBXBuildFile section */
 		00CF21C4C9A272F2C08A321854A26B9B /* CALayerWithClipRender.m in Sources */ = {isa = PBXBuildFile; fileRef = A1A68370798BE39E63A7327642F6686F /* CALayerWithClipRender.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		00DBB1ED94A9010D50C6B2A1AD554882 /* FLTIntegrationTestRunner.m in Sources */ = {isa = PBXBuildFile; fileRef = 94CD497D901F169CAF6402C1584A2DD9 /* FLTIntegrationTestRunner.m */; };
 		00F2D18078FB7900E32D87C5F130F794 /* SVGKParseResult.h in Headers */ = {isa = PBXBuildFile; fileRef = 73F060DE80F9F1F921502DC3D77D5A04 /* SVGKParseResult.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		01B4AFF9FB5EBDBD057F5573412FE9D0 /* SVGLinearGradientElement.h in Headers */ = {isa = PBXBuildFile; fileRef = 86EFE95E174BDB2F759B7D09A249FD64 /* SVGLinearGradientElement.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		02BF98568D16D6A3D5F42C064910418E /* ImageUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC7BB16298B6FFF0CB2B3EEEC8EB721E /* ImageUtils.swift */; };
@@ -55,7 +56,7 @@
 		116C2482F79AF5DC1EB6945B79A57DA2 /* SVGDocument.m in Sources */ = {isa = PBXBuildFile; fileRef = B73D4E3B8E76A60C438E28F2740D817F /* SVGDocument.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		119B4C15D54EEF3D428589B7D245E661 /* CupertinoSearchBarFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = E954F929873275823A510993195E01F2 /* CupertinoSearchBarFactory.swift */; };
 		11AA879620FC13D7026A28B6BFD92E6D /* CAShapeLayerWithClipRender.h in Headers */ = {isa = PBXBuildFile; fileRef = 6441BBB07F65B6E2B0891C9BC08D5302 /* CAShapeLayerWithClipRender.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		11ABAA838C48AF2E571739A401FBF880 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A4FCB85E88325117CDB781014BC649B /* Foundation.framework */; };
+		11ABAA838C48AF2E571739A401FBF880 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9BF5A1995A3EF62BB3E4BF8D7588E81 /* Foundation.framework */; };
 		15822FED48A1BC036DD05AE8D8E06B3A /* SVGKInlineResource.h in Headers */ = {isa = PBXBuildFile; fileRef = 5C8004A8195ECA72BCD4F3F4D6E8C5D1 /* SVGKInlineResource.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		180C9ECBD0300370362F6B0043E5CAA9 /* SVGTextContentElement.h in Headers */ = {isa = PBXBuildFile; fileRef = DC1C1E86CF930B7015642FAB2C97CC92 /* SVGTextContentElement.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		1A43127535275A603751EBE9C22EFB76 /* SVGRadialGradientElement.h in Headers */ = {isa = PBXBuildFile; fileRef = A629FFA4F5572A8790FDD4551AB5BA8A /* SVGRadialGradientElement.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -78,6 +79,7 @@
 		2AA67FD6F2DB55A0A4A3DD7A1C92756D /* SVGLength.h in Headers */ = {isa = PBXBuildFile; fileRef = A55AB2C8288FB9EC5F8F22D0008D45F2 /* SVGLength.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		2AE40FF0D78B59A762896E5B8CF36132 /* SVGPolylineElement.m in Sources */ = {isa = PBXBuildFile; fileRef = F5D7B8A7A452AABC13DA9AEE2D44E2F3 /* SVGPolylineElement.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		2AE9F9283DC28FE70DA5D7EA54DC6CA5 /* DDASLLogCapture.m in Sources */ = {isa = PBXBuildFile; fileRef = C82596AF23A62025C5A4BED8440683B7 /* DDASLLogCapture.m */; };
+		2B366C50BD9AD3A8DDA32BAB4F8F3D1A /* IntegrationTestIosTest.h in Headers */ = {isa = PBXBuildFile; fileRef = 04AC15088C3829E80851698F13B07FF5 /* IntegrationTestIosTest.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		2C450F6072322388ABF1059A65F3C21C /* SVGKPattern.m in Sources */ = {isa = PBXBuildFile; fileRef = 403D14B7AEEEE65B9CDEE36D5AF282D8 /* SVGKPattern.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		2C8902027F07FA48E9DCA71173815398 /* SVGRect.h in Headers */ = {isa = PBXBuildFile; fileRef = 8F1FC48CBEB4E25241BE98C93803EB58 /* SVGRect.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		2E1D7B1770D59F0DD517268DB9522941 /* SVGKit.h in Headers */ = {isa = PBXBuildFile; fileRef = D99DE292B2B759AF01B502825D7849CC /* SVGKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -112,8 +114,7 @@
 		410AD4D03B0703448C6FF5C15232C04F /* ProcessingInstruction.h in Headers */ = {isa = PBXBuildFile; fileRef = 01AA0E73224DCBC7A86C67B4FBE3F010 /* ProcessingInstruction.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		416BF04E773E08277C8F19FDECE708A8 /* CALayer+RecursiveClone.h in Headers */ = {isa = PBXBuildFile; fileRef = FB306DFDD818DDA9823D311B55AA7516 /* CALayer+RecursiveClone.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		41C3967ED3D676BD9CDC9C0C3A273251 /* SVGKExporterNSData.h in Headers */ = {isa = PBXBuildFile; fileRef = F42AE7F73024A984569185C969C70CC4 /* SVGKExporterNSData.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		42369C093AC11C5A134A995B87360A70 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 501BF2A971C94512EA8D6BAE712ACC40 /* PrivacyInfo.xcprivacy */; };
-		436FB29D9C49365945FB43F7C8EF82AB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A4FCB85E88325117CDB781014BC649B /* Foundation.framework */; };
+		424A3856870B75AF4575AE0D86F98A4D /* IntegrationTestIosTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 9E72906B489A1C22E8D3E05CBB756C8F /* IntegrationTestIosTest.m */; };
 		43DA0DEFFC74FE1A4AD98C434349D378 /* SVGMatrix.h in Headers */ = {isa = PBXBuildFile; fileRef = 4A562CB23B43D9023EFCED168D02109D /* SVGMatrix.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		441FB491E892D47508B1D158BD7B28C8 /* LiquidGlassContainerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB0E2F60AE95E0A694ADE82451E4389 /* LiquidGlassContainerFactory.swift */; };
 		44699FD1E6B3517989E9C9489994D6EA /* SVGStylable.h in Headers */ = {isa = PBXBuildFile; fileRef = 5057DB17B24E21E4D37179FF9E1DEC86 /* SVGStylable.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -155,7 +156,6 @@
 		5F89E961FD7AB7CE4BF0929D6111F8E0 /* StyleSheet.m in Sources */ = {isa = PBXBuildFile; fileRef = 02DCCD98ED17553C9370A02FF69E6FA3 /* StyleSheet.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		6116D27BE3440A3BB1D87B568B528DE7 /* CDATASection.h in Headers */ = {isa = PBXBuildFile; fileRef = E17D928D200D60F8C9B4156865F0A976 /* CDATASection.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		6121163D95BA810328089CA0C22494B9 /* SVGElement_ForParser.h in Headers */ = {isa = PBXBuildFile; fileRef = 5A51A93223A498258960F62F2B7B9BE7 /* SVGElement_ForParser.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		63A6F6FB2811A1678A1E7C7D047B22B9 /* GlassEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 684FCAF92A9CAF3644EA9F34B1A87B64 /* GlassEffect.swift */; };
 		64338958282CC7AE1B333F40330DC74F /* SVGPreserveAspectRatio.m in Sources */ = {isa = PBXBuildFile; fileRef = 35FED2D3E867FCC4DBA23D0C2E4B2632 /* SVGPreserveAspectRatio.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		6475C0A6A75258E0E5E209629DDA20D7 /* DDMultiFormatter.h in Headers */ = {isa = PBXBuildFile; fileRef = 7D687449EAABC4F7F10EEA68A63DDF6A /* DDMultiFormatter.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		653DAE1ECEC9F38670AF4EF2F4960D76 /* DocumentFragment.m in Sources */ = {isa = PBXBuildFile; fileRef = 7F9FE52739909A7636AED0E7C822709F /* DocumentFragment.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
@@ -167,6 +167,7 @@
 		682299FBC7F403BC92D3F4EBAC246959 /* SVGKImageRep.m in Sources */ = {isa = PBXBuildFile; fileRef = 43733EA5887A8C35A6D356FC5BE3294A /* SVGKImageRep.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		68FB337EA13AC152EDA4204DD974504E /* SVGClipPathElement.h in Headers */ = {isa = PBXBuildFile; fileRef = A7C5C0416462266618D3A7E791E49829 /* SVGClipPathElement.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		697D4809E9FA0F44948CAC570D96853D /* DDFileLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 13BAD826A0F069B9B2828277D54C1C66 /* DDFileLogger.m */; };
+		6A75C5318FFD11A65720BAC4EF47F3DF /* IntegrationTestPlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = B243559166003CECB0F6FC3716621A90 /* IntegrationTestPlugin.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		6A797A92D46C281FF1DF5CC4E8E58B95 /* Element.m in Sources */ = {isa = PBXBuildFile; fileRef = D25DB86F4D5F14D10CFA143359058D70 /* Element.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		6AA94DA803E35F9B29388AF5310F463F /* SVGElementInstance_Mutable.h in Headers */ = {isa = PBXBuildFile; fileRef = AC69976DD3AA86755CB73B1968208A2E /* SVGElementInstance_Mutable.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		6AE5BC59A79EF2FFF8106AA9712E5180 /* CSSStyleSheet.m in Sources */ = {isa = PBXBuildFile; fileRef = 9D5413137C558B6D45CD01F0A6ECFB9C /* CSSStyleSheet.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
@@ -209,6 +210,9 @@
 		86C6C74B338E1D1A29DAA62FE4742706 /* SVGKParserDefsAndUse.m in Sources */ = {isa = PBXBuildFile; fileRef = 80619AD41ABFC52178026013A1B1714C /* SVGKParserDefsAndUse.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		874C7CF9451247EC914833B32E8F87B7 /* SVGKSourceURL.m in Sources */ = {isa = PBXBuildFile; fileRef = DB3DDFB9E4674FEF8EED4FD2E5217AD5 /* SVGKSourceURL.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		89787991E8FDC81334252949CA012DF6 /* SVGKExporterNSImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 5E9415B2CCFE59DC6274B01F76244204 /* SVGKExporterNSImage.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		89863C7C962F380B494F41BD947C2291 /* GlassButtonGroupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2147DF25BDB3945FA1C04A4A61617C1F /* GlassButtonGroupView.swift */; };
+		898F57570FA3E297EA6915712A16B230 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9BF5A1995A3EF62BB3E4BF8D7588E81 /* Foundation.framework */; };
+		8A655B581F2FFA1A700C0AA32E29941E /* integration_test-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C4C653B6D84A09AAE389E3D85F9BB10E /* integration_test-dummy.m */; };
 		8ABCA6251B2A8CFF633DABC90D97529E /* SVGRectElement.h in Headers */ = {isa = PBXBuildFile; fileRef = F37829202DE05FE489B94986E51F612A /* SVGRectElement.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		8D16D562FB48434BB3B024A612E8C990 /* DDContextFilterLogFormatter+Deprecated.h in Headers */ = {isa = PBXBuildFile; fileRef = 932B339FE79CA42D8BC7DCE1246B2291 /* DDContextFilterLogFormatter+Deprecated.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		8DA8F3E3C4303F3B490849C87511D37E /* CupertinoSwitchFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96041481EA18464046A9A2E7E715115A /* CupertinoSwitchFactory.swift */; };
@@ -217,6 +221,7 @@
 		92D1FBC12BD330C8E2810B9CC9E9C060 /* SVGUseElement_Mutable.h in Headers */ = {isa = PBXBuildFile; fileRef = ECD1E1366E738DC7404BB43BA3824BC8 /* SVGUseElement_Mutable.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		950820AE61BCBE9D6C3DDBBC8306AC12 /* SwitchShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA9F7BE868DBC2DCEB8A7333EE5316C0 /* SwitchShared.swift */; };
 		953834380497DD4C8E47CC61B02F7004 /* SVGPreserveAspectRatio.h in Headers */ = {isa = PBXBuildFile; fileRef = F16FC83DE2901F789D5B3F7DC12B7FCC /* SVGPreserveAspectRatio.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9572D5F85F03BD01E8D2140E3D039C31 /* FLTIntegrationTestRunner.h in Headers */ = {isa = PBXBuildFile; fileRef = 426436CA9576AEA83010DA065EF9E728 /* FLTIntegrationTestRunner.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		962DA0A695A038D4513E82F9CAFFC1E2 /* NSData+NSInputStream.h in Headers */ = {isa = PBXBuildFile; fileRef = 5A09AB0E5411D505826CBB4B31A01A7C /* NSData+NSInputStream.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		9635D26FA9BAF38D56B2447DF76AF552 /* CupertinoPopupMenuButtonPlatformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F68E02F28B78EDE80FA97616BD25D3C6 /* CupertinoPopupMenuButtonPlatformView.swift */; };
 		965949C27B4053F316FAF39D31E68DDE /* SVGTextPositioningElement.h in Headers */ = {isa = PBXBuildFile; fileRef = 4DC3A1AD91BC4CA4351F7770D4C43566 /* SVGTextPositioningElement.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -234,6 +239,7 @@
 		A01AC941AC435835EA6895C3F16D00A6 /* SVGNumber.h in Headers */ = {isa = PBXBuildFile; fileRef = 2D4CD3505E3EA2314A02B00BCB89BC0F /* SVGNumber.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		A0CC088C61DC97E08F38C9C5C0349F23 /* SVGKImage.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CC07909AFB2FFD527AB9AA6F26ABBA4 /* SVGKImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		A1FAC3027829C029CA68C4A208631F6E /* Document+Mutable.h in Headers */ = {isa = PBXBuildFile; fileRef = DCBCF5B45A8296124EE4B903280AC320 /* Document+Mutable.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A29890D9FBB929DC034C2003F46819E5 /* IntegrationTestPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = 7A1331D07F6C29B00F5E6F2ADACF6A92 /* IntegrationTestPlugin.m */; };
 		A38B19EC4DB8A089D20DF7603BB76401 /* SVGKParserPatternsAndGradients.m in Sources */ = {isa = PBXBuildFile; fileRef = DFDB7DAAE2EABB12BAADFB1E32F4CF64 /* SVGKParserPatternsAndGradients.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		A4EF985D2FAA4ACDC11756B602CCCA4B /* DDFileLogger.h in Headers */ = {isa = PBXBuildFile; fileRef = 0F6AD801BC473A5F5E4F67C68FE3738A /* DDFileLogger.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		A4F5C9454DED45F13FC2BA1C2966B0C9 /* SVGKSourceNSData.m in Sources */ = {isa = PBXBuildFile; fileRef = 5D5EE3BA5E482F01D5A4F85BE44437F8 /* SVGKSourceNSData.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
@@ -290,6 +296,7 @@
 		D1BDD4486D3E1309B04D151C39F233AC /* SVGKImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 582604B43C38A1187218048E99684FA6 /* SVGKImage.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		D1E2FE847BC704B6CCDCA621961DCEA9 /* DocumentFragment.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B02C0DF053589EE0F442CCB3569CB60 /* DocumentFragment.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		D2840D5E57A0E556CBCF0D159D5A08F7 /* SVGLength.m in Sources */ = {isa = PBXBuildFile; fileRef = E97ECFC49446B4A8FE50FE3A0C2A3CB8 /* SVGLength.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		D3161FF34F8E2B45AD80A7B9450BE18B /* integration_test-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = D57EBBBC09A7503AAF9906A1FB3D4257 /* integration_test-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		D41E6EF9A3E783FE040A079D0FD6E1CE /* SVGTextLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = CC2119C239DF04A71195BF79EA644D72 /* SVGTextLayer.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		D448EAF06EA3A714E6429BCDB2E4C782 /* SVGKImageRep.h in Headers */ = {isa = PBXBuildFile; fileRef = 4E43F2FA54605F8695F3339146E22E8C /* SVGKImageRep.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		D4808C7E8A403FE9FF271ACCAD8F14A8 /* SVGKLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = 2DC73CD58A343D7AA46E40E7293FD343 /* SVGKLayer.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -313,6 +320,7 @@
 		E4DE02D9379CAB0BFD26992A9B121F2B /* SVGKParserGradient.m in Sources */ = {isa = PBXBuildFile; fileRef = CC295E0E55122077217077EE7FCCB50F /* SVGKParserGradient.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		E602819B253796FCE225DB77C1D3CA3A /* SVGKParserDOM.m in Sources */ = {isa = PBXBuildFile; fileRef = 297B777FCD501B48AAC3AC444C4BDC22 /* SVGKParserDOM.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		E6A310F02A2C8A6C3EA5F26FC648849D /* CSSValue_ForSubclasses.h in Headers */ = {isa = PBXBuildFile; fileRef = 494B4FC6AC1B2C503F0FE8A40FFCB482 /* CSSValue_ForSubclasses.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E75C2B3914EF9EF16E865B5CB25ABCEA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 501BF2A971C94512EA8D6BAE712ACC40 /* PrivacyInfo.xcprivacy */; };
 		E895254EBD718C5992A3FE2420695EB3 /* SVGElementInstance.h in Headers */ = {isa = PBXBuildFile; fileRef = C2B681A75EC168E8AC3E01DD5BFC7C60 /* SVGElementInstance.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		E8B780DD379B3EA4BACF6789B769FEED /* CSSValueList.m in Sources */ = {isa = PBXBuildFile; fileRef = EA04A177FD389F73C7075ACB88263AA1 /* CSSValueList.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		E908C964E976B5130969710C37E9F6F8 /* StyleSheetList.m in Sources */ = {isa = PBXBuildFile; fileRef = 218718D2867A282330AEEE7F501833FD /* StyleSheetList.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
@@ -326,6 +334,7 @@
 		EC037981604D5B6D7D35FFC72C9B7953 /* CALayer+RecursiveClone.m in Sources */ = {isa = PBXBuildFile; fileRef = 229944556F7CA6588CBDBFB19AA12CAD /* CALayer+RecursiveClone.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		EE7C0B9FBE1BF7122D844E5FD79ADF4C /* SVGElementInstanceList.m in Sources */ = {isa = PBXBuildFile; fileRef = 03E41C725ACFD617D619B4B8BCD3B53F /* SVGElementInstanceList.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		F0294C8C5C87913E8BD5B9277E205FCA /* SVGKDefine.h in Headers */ = {isa = PBXBuildFile; fileRef = 2D4C8122A9A7110901703DA914F9206B /* SVGKDefine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F0B5F09A184374E75F6B3C417B3F27C4 /* CupertinoSliderFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF850A2D985A082C6E4FEAACE4368766 /* CupertinoSliderFactory.swift */; };
 		F1DCCFE199A2F50755305775F5E21781 /* CGPathAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = 26FA5444D6E81EBA286433CACCCDC05B /* CGPathAdditions.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		F27A5E48074EA80A48DF2E6C28358366 /* SVGSwitchElement.m in Sources */ = {isa = PBXBuildFile; fileRef = C749424D5E6387528D49FE15ED380EE1 /* SVGSwitchElement.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
 		F358219D146C35C34AF608B0BF1574EE /* SVGKSourceNSData.h in Headers */ = {isa = PBXBuildFile; fileRef = FCB5CAB376990FA10606C2DD3A4DC5F4 /* SVGKSourceNSData.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -349,68 +358,82 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		3F5B5A846D42A38749933AC61F134BDB /* PBXContainerItemProxy */ = {
+		23D7EF7CE0319BBD181C75B0357CC28E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = EDCE3843D7663ACDA3406FFAC4F448D2;
-			remoteInfo = cupertino_native_better;
+			remoteGlobalIDString = B537A1FD6BC67DF7FE8C2B34E5CE6F19;
+			remoteInfo = SVGKit;
 		};
-		7280EA460019EFC91B15B0226633D259 /* PBXContainerItemProxy */ = {
+		5295589B640EDC2B4BAF840E1B80778A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8B74B458B450D74B75744B87BD747314;
+			remoteInfo = "Pods-Runner";
+		};
+		6F92E914108783973DA524E51A84DFD6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E95654B155D25890BE8E26081FCA8265;
+			remoteInfo = CocoaLumberjack;
+		};
+		96C6F9CFFAA6EF0F44232E30828F762F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		A03AF982D4BF8F98340890792023728C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E95654B155D25890BE8E26081FCA8265;
+			remoteInfo = CocoaLumberjack;
+		};
+		B0F7D74EE2A318A1C61BF5132EFE524F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		C0EC68EA3B30D9407FD38B006F608FE7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ADE86197C9EC7D5D7AB212E24AE13395;
+			remoteInfo = integration_test;
+		};
+		C480A93509BBEDDC93A4E4BA20FF5C89 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B537A1FD6BC67DF7FE8C2B34E5CE6F19;
+			remoteInfo = SVGKit;
+		};
+		C5F5D8E49EA64B225CBAEBCF3DCEA6F6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 276021C4482165D46E0CBBEFB822FE95;
 			remoteInfo = "CocoaLumberjack-CocoaLumberjackPrivacy";
 		};
-		738D5EE63834AE2147D13DA3F956F386 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = E95654B155D25890BE8E26081FCA8265;
-			remoteInfo = CocoaLumberjack;
-		};
-		753F84A31050EC712233586102FB452F /* PBXContainerItemProxy */ = {
+		D6053E78F02DB9C80C34254DB08E05C5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
 			remoteInfo = Flutter;
 		};
-		84A17694155BD13209DA071F78A46E53 /* PBXContainerItemProxy */ = {
+		DEAFEED5358281D41FAFB331DD3A82FF /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = B537A1FD6BC67DF7FE8C2B34E5CE6F19;
-			remoteInfo = SVGKit;
-		};
-		C4AA334FA415D782818FD6A14AB53B03 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = E95654B155D25890BE8E26081FCA8265;
-			remoteInfo = CocoaLumberjack;
-		};
-		C971AE49AE496D2AD6797479A348B110 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
-			remoteInfo = Flutter;
-		};
-		E7BD497587CF15D1D6863801214C7355 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B537A1FD6BC67DF7FE8C2B34E5CE6F19;
-			remoteInfo = SVGKit;
-		};
-		F9D5A4EEEA1C3A60B66F343986481579 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8B74B458B450D74B75744B87BD747314;
-			remoteInfo = "Pods-Runner";
+			remoteGlobalIDString = EDCE3843D7663ACDA3406FFAC4F448D2;
+			remoteInfo = cupertino_native_better;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -422,6 +445,7 @@
 		02DCCD98ED17553C9370A02FF69E6FA3 /* StyleSheet.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = StyleSheet.m; path = "Source/DOM classes/Core DOM/StyleSheet.m"; sourceTree = "<group>"; };
 		03E41C725ACFD617D619B4B8BCD3B53F /* SVGElementInstanceList.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGElementInstanceList.m; path = "Source/DOM classes/SVG-DOM/SVGElementInstanceList.m"; sourceTree = "<group>"; };
 		03E8AD2E8B75443E12D3D3BD12A9900E /* Pods-RunnerTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-RunnerTests.debug.xcconfig"; sourceTree = "<group>"; };
+		04AC15088C3829E80851698F13B07FF5 /* IntegrationTestIosTest.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = IntegrationTestIosTest.h; path = ../../../../../../../../../../../flutter/packages/integration_test/ios/integration_test/Sources/integration_test/include/IntegrationTestIosTest.h; sourceTree = "<group>"; };
 		04EEAA5A187ABD5C6B32417921CE6533 /* SVGKSourceString.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGKSourceString.h; path = Source/Sources/SVGKSourceString.h; sourceTree = "<group>"; };
 		074C94047C8666200BDE5F0037814E72 /* CSSRule.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CSSRule.h; path = "Source/DOM classes/Core DOM/CSSRule.h"; sourceTree = "<group>"; };
 		0810EA11E0C9957E9AEE6B0BCD1965AE /* SVGGradientLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGGradientLayer.m; path = "Source/QuartzCore additions/SVGGradientLayer.m"; sourceTree = "<group>"; };
@@ -486,7 +510,7 @@
 		362CBC70428C57FDD1F5874382F0BB97 /* DDLegacyMacros.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = DDLegacyMacros.h; path = "Sources/CocoaLumberjack/Supporting Files/DDLegacyMacros.h"; sourceTree = "<group>"; };
 		385CB59A1B0814B2BF1B7981AAE4EDBA /* cupertino_native_better-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "cupertino_native_better-Info.plist"; sourceTree = "<group>"; };
 		3A2D02B062860416353A41B2F80E39BC /* DDAssertMacros.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = DDAssertMacros.h; path = Sources/CocoaLumberjack/include/CocoaLumberjack/DDAssertMacros.h; sourceTree = "<group>"; };
-		3B476D0A728D2C9965D7C26B3B760BD4 /* GlassButtonGroupView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GlassButtonGroupView.swift; path = ../../../../../../../../ios/Classes/Views/GlassButtonGroupView.swift; sourceTree = "<group>"; };
+		3B8966D7413205B898AA0127D7694834 /* integration_test-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "integration_test-Info.plist"; sourceTree = "<group>"; };
 		3B94690287B5CDE106643081B38A9BCC /* Text.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Text.h; path = "Source/DOM classes/Core DOM/Text.h"; sourceTree = "<group>"; };
 		3D01D2E1C9EB3D18A0FA7406DF4EA39F /* FloatingIslandPlatformView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FloatingIslandPlatformView.swift; path = ../../../../../../../../ios/Classes/Views/FloatingIslandPlatformView.swift; sourceTree = "<group>"; };
 		3D9B8085F11E2D4B5EF8B3F6DB2DE8EE /* CupertinoTabBarFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CupertinoTabBarFactory.swift; path = ../../../../../../../../ios/Classes/Factories/CupertinoTabBarFactory.swift; sourceTree = "<group>"; };
@@ -497,7 +521,7 @@
 		403D14B7AEEEE65B9CDEE36D5AF282D8 /* SVGKPattern.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGKPattern.m; path = Source/Utils/SVGKPattern.m; sourceTree = "<group>"; };
 		40D2F620370EC6E3F12849D896B9352D /* SVGGroupElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGGroupElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGGroupElement.m"; sourceTree = "<group>"; };
 		41B391908BBF47CFB54B5E0ACCCF353D /* SVGKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SVGKit.debug.xcconfig; sourceTree = "<group>"; };
-		423FE8A95B7B85FEF599165586AA0BCA /* LiquidGlassContainerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LiquidGlassContainerView.swift; path = ../../../../../../../../ios/Classes/Views/LiquidGlassContainerView.swift; sourceTree = "<group>"; };
+		426436CA9576AEA83010DA065EF9E728 /* FLTIntegrationTestRunner.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FLTIntegrationTestRunner.h; path = ../../../../../../../../../../../flutter/packages/integration_test/ios/integration_test/Sources/integration_test/include/FLTIntegrationTestRunner.h; sourceTree = "<group>"; };
 		4292CCD9BDFA403CDCD551623CFC62AF /* CSSValueList.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CSSValueList.h; path = "Source/DOM classes/Core DOM/CSSValueList.h"; sourceTree = "<group>"; };
 		43733EA5887A8C35A6D356FC5BE3294A /* SVGKImageRep.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGKImageRep.m; path = "Source/AppKit additions/SVGKImageRep.m"; sourceTree = "<group>"; };
 		44E65A6381E325220BE0F4DBC75EECF0 /* SVGGroupElement.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGGroupElement.h; path = "Source/DOM classes/Unported or Partial DOM/SVGGroupElement.h"; sourceTree = "<group>"; };
@@ -527,6 +551,7 @@
 		519AF98C92B517DD023896CD077EBFD4 /* CocoaLumberjack-CocoaLumberjackPrivacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "CocoaLumberjack-CocoaLumberjackPrivacy"; path = CocoaLumberjackPrivacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		51BE3EB013DC280BC62F3AFD741376AC /* SVGStyleCatcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGStyleCatcher.h; path = "Source/DOM classes/Unported or Partial DOM/SVGStyleCatcher.h"; sourceTree = "<group>"; };
 		536C526EDDA3C8E52F1AE592F01A2C65 /* CocoaLumberjack-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CocoaLumberjack-Info.plist"; sourceTree = "<group>"; };
+		537A7EDB4C11796AC5F6C68937036DA7 /* integration_test.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = integration_test.release.xcconfig; sourceTree = "<group>"; };
 		559E22AF8C50CCAFC36A130B1174C932 /* SVGTextElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGTextElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGTextElement.m"; sourceTree = "<group>"; };
 		55D81F590D2735EF35160F433DFD4170 /* SVGElementInstanceList_Internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGElementInstanceList_Internal.h; path = "Source/DOM classes/SVG-DOM/SVGElementInstanceList_Internal.h"; sourceTree = "<group>"; };
 		56F5AF8DE823DA4A53C02168149D996D /* Flutter.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = Flutter.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
@@ -562,12 +587,12 @@
 		6D4658B751FE64EB4E8B1A74A3629EBA /* DDContextFilterLogFormatter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = DDContextFilterLogFormatter.m; path = Sources/CocoaLumberjack/Extensions/DDContextFilterLogFormatter.m; sourceTree = "<group>"; };
 		6DBBF6218650773DB02EC4120E84634D /* CLIColor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLIColor.h; path = Sources/CocoaLumberjack/include/CocoaLumberjack/CLIColor.h; sourceTree = "<group>"; };
 		6E25A0E411EE67641B78AC2DDCE1DEAF /* SVGKPointsAndPathsParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGKPointsAndPathsParser.m; path = Source/Parsers/SVGKPointsAndPathsParser.m; sourceTree = "<group>"; };
+		6E399DAD60D4A354E3091151831E60E5 /* integration_test.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = integration_test.debug.xcconfig; sourceTree = "<group>"; };
 		6E96D32244E5133F8B9E9B6DAB8EE70C /* SVGKParserStyles.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGKParserStyles.h; path = "Source/Parsers/Parser Extensions/SVGKParserStyles.h"; sourceTree = "<group>"; };
 		6FDF80E3DD7287B0FC8C6A37FE19EA0B /* CocoaLumberjack-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CocoaLumberjack-prefix.pch"; sourceTree = "<group>"; };
 		700DA7C1047A0BB0DAA333D3F58C03AC /* DOMHelperUtilities.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = DOMHelperUtilities.h; path = "Source/DOM classes/Core DOM/DOMHelperUtilities.h"; sourceTree = "<group>"; };
 		728A5ED1DD60BAC8C8F382A87B976F84 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
 		72BA207618F19A869AE3E722BB464391 /* SVGLineElement.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGLineElement.h; path = "Source/DOM classes/Unported or Partial DOM/SVGLineElement.h"; sourceTree = "<group>"; };
-		7309C904924935908EEE36B37C8E0837 /* CupertinoButtonPlatformView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CupertinoButtonPlatformView.swift; path = ../../../../../../../../ios/Classes/Views/CupertinoButtonPlatformView.swift; sourceTree = "<group>"; };
 		73F060DE80F9F1F921502DC3D77D5A04 /* SVGKParseResult.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGKParseResult.h; path = Source/Parsers/SVGKParseResult.h; sourceTree = "<group>"; };
 		748C3BF6D24E8B8BEB55264F6214F981 /* CocoaLumberjack.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CocoaLumberjack.debug.xcconfig; sourceTree = "<group>"; };
 		75F229D87E65C75731888B2FBBCD27F5 /* SVGHelperUtilities.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGHelperUtilities.h; path = "Source/DOM classes/SVG-DOM/SVGHelperUtilities.h"; sourceTree = "<group>"; };
@@ -578,7 +603,9 @@
 		7912B249616A2F67C392E5572D96626F /* AppleSucksDOMImplementation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AppleSucksDOMImplementation.m; path = "Source/DOM classes/Core DOM/AppleSucksDOMImplementation.m"; sourceTree = "<group>"; };
 		79CC2A159C52A9A11A42A1C2289B0966 /* SVGKImageView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGKImageView.h; path = Source/ImageViews/SVGKImageView.h; sourceTree = "<group>"; };
 		79F83F4D505FA40C1CD18A8029181D59 /* Pods-RunnerTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-RunnerTests-acknowledgements.plist"; sourceTree = "<group>"; };
-		7A88224AD93E679D2894BB5AA43E4AB6 /* GlassButtonConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GlassButtonConfig.swift; path = ../../../../../../../../ios/Classes/Shared/GlassButtonConfig.swift; sourceTree = "<group>"; };
+		7A1331D07F6C29B00F5E6F2ADACF6A92 /* IntegrationTestPlugin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = IntegrationTestPlugin.m; path = ../../../../../../../../../../flutter/packages/integration_test/ios/integration_test/Sources/integration_test/IntegrationTestPlugin.m; sourceTree = "<group>"; };
+		7B5303BECA2A6142C6A99B312C486D6D /* Flutter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.debug.xcconfig; sourceTree = "<group>"; };
+		7BA8EFC410259111CD07696B47D62CB8 /* integration_test-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "integration_test-prefix.pch"; sourceTree = "<group>"; };
 		7BFD17A886396AA1A68BCC8BCCEC4FE9 /* SVGDefsElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGDefsElement.m; path = "Source/DOM classes/SVG-DOM/SVGDefsElement.m"; sourceTree = "<group>"; };
 		7C894A060673CDF4F2B1B50E5C444E5B /* SVGKSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGKSource.m; path = Source/SVGKSource.m; sourceTree = "<group>"; };
 		7D0A7C43ED31544B8A83826865F335B9 /* SVGGradientElement.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGGradientElement.h; path = "Source/DOM classes/Unported or Partial DOM/SVGGradientElement.h"; sourceTree = "<group>"; };
@@ -614,7 +641,7 @@
 		91F2AF929604E6D8FAC2A8A50D4F3F7E /* SVGTextPositioningElement_Mutable.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGTextPositioningElement_Mutable.h; path = "Source/DOM classes/SVG-DOM/SVGTextPositioningElement_Mutable.h"; sourceTree = "<group>"; };
 		92F59A87502C27A9546E0F9737623F22 /* DOMGlobalSettings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = DOMGlobalSettings.h; path = "Source/DOM classes/Core DOM/DOMGlobalSettings.h"; sourceTree = "<group>"; };
 		932B339FE79CA42D8BC7DCE1246B2291 /* DDContextFilterLogFormatter+Deprecated.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "DDContextFilterLogFormatter+Deprecated.h"; path = "Sources/CocoaLumberjack/include/CocoaLumberjack/DDContextFilterLogFormatter+Deprecated.h"; sourceTree = "<group>"; };
-		96041481EA18464046A9A2E7E715115A /* CupertinoSwitchFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CupertinoSwitchFactory.swift; path = ../../../../../../../../ios/Classes/Factories/CupertinoSwitchFactory.swift; sourceTree = "<group>"; };
+		94CD497D901F169CAF6402C1584A2DD9 /* FLTIntegrationTestRunner.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FLTIntegrationTestRunner.m; path = ../../../../../../../../../../flutter/packages/integration_test/ios/integration_test/Sources/integration_test/FLTIntegrationTestRunner.m; sourceTree = "<group>"; };
 		9624A1BA1F067DF6EE3D9700E09B27B1 /* SVGKLayeredImageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGKLayeredImageView.m; path = Source/ImageViews/SVGKLayeredImageView.m; sourceTree = "<group>"; };
 		96D80A8591D50925CFF615B2B0243242 /* DocumentStyle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = DocumentStyle.h; path = "Source/DOM classes/Core DOM/DocumentStyle.h"; sourceTree = "<group>"; };
 		97012DAE10F4F6954AC59EF9EEACB0EB /* SVGAnimatedPreserveAspectRatio.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGAnimatedPreserveAspectRatio.m; path = "Source/DOM classes/SVG-DOM/SVGAnimatedPreserveAspectRatio.m"; sourceTree = "<group>"; };
@@ -630,7 +657,7 @@
 		9D5413137C558B6D45CD01F0A6ECFB9C /* CSSStyleSheet.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CSSStyleSheet.m; path = "Source/DOM classes/Core DOM/CSSStyleSheet.m"; sourceTree = "<group>"; };
 		9D6053EB655CFE7467C34F1E5AD58418 /* cupertino_native_better-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "cupertino_native_better-prefix.pch"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		9DC157BBCAEFD7BD0F707CD3957E13F5 /* CupertinoIconFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CupertinoIconFactory.swift; path = ../../../../../../../../ios/Classes/Factories/CupertinoIconFactory.swift; sourceTree = "<group>"; };
+		9E72906B489A1C22E8D3E05CBB756C8F /* IntegrationTestIosTest.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = IntegrationTestIosTest.m; path = ../../../../../../../../../../flutter/packages/integration_test/ios/integration_test/Sources/integration_test/IntegrationTestIosTest.m; sourceTree = "<group>"; };
 		9E921903354DB6918BBE69F34A30BB84 /* SVGMatrix.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGMatrix.m; path = "Source/DOM classes/SVG-DOM/SVGMatrix.m"; sourceTree = "<group>"; };
 		9E9B12BCE5540D02A80250C3EC16D399 /* Pods-RunnerTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-RunnerTests-umbrella.h"; sourceTree = "<group>"; };
 		A005BBDDAE5D7238081A14194867070A /* Flutter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.debug.xcconfig; sourceTree = "<group>"; };
@@ -648,12 +675,14 @@
 		AA6F4001FB33904351176DE1535E00B9 /* cupertino_native_better */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = cupertino_native_better; path = cupertino_native_better.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		AC69976DD3AA86755CB73B1968208A2E /* SVGElementInstance_Mutable.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGElementInstance_Mutable.h; path = "Source/DOM classes/SVG-DOM/SVGElementInstance_Mutable.h"; sourceTree = "<group>"; };
 		AC8FE152530FBDCE460186B326C1A8FB /* Pods-RunnerTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-RunnerTests.release.xcconfig"; sourceTree = "<group>"; };
-		ADA34965950E12540083F8CB0D2CCF04 /* CupertinoGlassButtonGroupFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CupertinoGlassButtonGroupFactory.swift; path = ../../../../../../../../ios/Classes/Factories/CupertinoGlassButtonGroupFactory.swift; sourceTree = "<group>"; };
+		ADF3001ACF93D763A8CAD56315297123 /* CupertinoSwitchPlatformView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CupertinoSwitchPlatformView.swift; path = ../../../../../../../../ios/Classes/Views/CupertinoSwitchPlatformView.swift; sourceTree = "<group>"; };
 		AE7CDBEAFCBC8E6BC981EE503EF93C38 /* SVGCircleElement.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGCircleElement.h; path = "Source/DOM classes/Unported or Partial DOM/SVGCircleElement.h"; sourceTree = "<group>"; };
 		AF2ADDD9B66D26C9D15F812BF54DCFEE /* SVGElementInstanceList.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGElementInstanceList.h; path = "Source/DOM classes/SVG-DOM/SVGElementInstanceList.h"; sourceTree = "<group>"; };
 		B00A5ECAED4CA0C16FF7C65365BC0334 /* Pods-RunnerTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-RunnerTests-Info.plist"; sourceTree = "<group>"; };
 		B01B24E857704660CB6F000FCF699EA0 /* SVGGradientStop.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGGradientStop.h; path = "Source/DOM classes/Unported or Partial DOM/SVGGradientStop.h"; sourceTree = "<group>"; };
 		B0BD57AB3672E53828D11C2A3368023A /* Pods-RunnerTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-RunnerTests.modulemap"; sourceTree = "<group>"; };
+		B22E8471A5BCCE1F7CB4CE31BE3F9909 /* LiquidGlassContainerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LiquidGlassContainerView.swift; path = ../../../../../../../../ios/Classes/Views/LiquidGlassContainerView.swift; sourceTree = "<group>"; };
+		B243559166003CECB0F6FC3716621A90 /* IntegrationTestPlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = IntegrationTestPlugin.h; path = ../../../../../../../../../../../flutter/packages/integration_test/ios/integration_test/Sources/integration_test/include/IntegrationTestPlugin.h; sourceTree = "<group>"; };
 		B26A91534014485D0757A1668749CAFC /* CSSRuleList.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CSSRuleList.m; path = "Source/DOM classes/Core DOM/CSSRuleList.m"; sourceTree = "<group>"; };
 		B2DFC88F99745F9B92A4559002D24C31 /* CLIColor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CLIColor.m; path = Sources/CocoaLumberjack/CLI/CLIColor.m; sourceTree = "<group>"; };
 		B3CD8187A199C3BA0928C306258808AD /* SVGGradientElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGGradientElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGGradientElement.m"; sourceTree = "<group>"; };
@@ -676,7 +705,8 @@
 		BDA25B9ED2025C170DB8FC7B1F016EF5 /* DDDispatchQueueLogFormatter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = DDDispatchQueueLogFormatter.h; path = Sources/CocoaLumberjack/include/CocoaLumberjack/DDDispatchQueueLogFormatter.h; sourceTree = "<group>"; };
 		BE0B6008F0B660D9BD27A23829A3B44A /* CSSStyleSheet.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CSSStyleSheet.h; path = "Source/DOM classes/Core DOM/CSSStyleSheet.h"; sourceTree = "<group>"; };
 		BE3109C27EDCF128C4EB780F4A674D26 /* CharacterData.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CharacterData.m; path = "Source/DOM classes/Core DOM/CharacterData.m"; sourceTree = "<group>"; };
-		BFB0E2F60AE95E0A694ADE82451E4389 /* LiquidGlassContainerFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LiquidGlassContainerFactory.swift; path = ../../../../../../../../ios/Classes/Factories/LiquidGlassContainerFactory.swift; sourceTree = "<group>"; };
+		BFF93843B25361F6FF30C56D408D6994 /* integration_test.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = integration_test.podspec; path = ../../../../../../../flutter/packages/integration_test/ios/integration_test.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		C11BB0A80D2F59E153E74119E558B5CE /* CupertinoIconFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CupertinoIconFactory.swift; path = ../../../../../../../../ios/Classes/Factories/CupertinoIconFactory.swift; sourceTree = "<group>"; };
 		C15D7DEBED379F83B2E7B8F833D38302 /* SVGKSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGKSource.h; path = Source/SVGKSource.h; sourceTree = "<group>"; };
 		C217872E177CE637A6CF541D8694B638 /* SVGGradientStop.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGGradientStop.m; path = "Source/DOM classes/Unported or Partial DOM/SVGGradientStop.m"; sourceTree = "<group>"; };
 		C24C1A035F22D24883C6F1876F274C6F /* Pods-Runner.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Runner.modulemap"; sourceTree = "<group>"; };
@@ -684,7 +714,9 @@
 		C2B681A75EC168E8AC3E01DD5BFC7C60 /* SVGElementInstance.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGElementInstance.h; path = "Source/DOM classes/SVG-DOM/SVGElementInstance.h"; sourceTree = "<group>"; };
 		C438CF39277A5FA884B1B845A03E7C3F /* CSSStyleRule.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CSSStyleRule.h; path = "Source/DOM classes/Core DOM/CSSStyleRule.h"; sourceTree = "<group>"; };
 		C457B87ACFB0561C01B5FFAD8C3C31EF /* SVGTitleElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGTitleElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGTitleElement.m"; sourceTree = "<group>"; };
+		C4C653B6D84A09AAE389E3D85F9BB10E /* integration_test-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "integration_test-dummy.m"; sourceTree = "<group>"; };
 		C50FD10CD19FF6999637BA5ECAF1681B /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
+		C51B0685D60AC555690B8E4BFF18F7B5 /* SwitchShared.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwitchShared.swift; path = ../../../../../../../../ios/Classes/Shared/SwitchShared.swift; sourceTree = "<group>"; };
 		C6407BEE5DF9E0589406BC9DEF153008 /* NodeList.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NodeList.m; path = "Source/DOM classes/Core DOM/NodeList.m"; sourceTree = "<group>"; };
 		C6A934731293D1C7909D2E5C59ADED73 /* SVGPathElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGPathElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGPathElement.m"; sourceTree = "<group>"; };
 		C749424D5E6387528D49FE15ED380EE1 /* SVGSwitchElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGSwitchElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGSwitchElement.m"; sourceTree = "<group>"; };
@@ -696,9 +728,9 @@
 		CC17998A9AF9812BC0A8DA145DC67ACC /* NSData+NSInputStream.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSData+NSInputStream.m"; path = "Source/Foundation additions/NSData+NSInputStream.m"; sourceTree = "<group>"; };
 		CC2119C239DF04A71195BF79EA644D72 /* SVGTextLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGTextLayer.m; path = "Source/QuartzCore additions/SVGTextLayer.m"; sourceTree = "<group>"; };
 		CC295E0E55122077217077EE7FCCB50F /* SVGKParserGradient.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGKParserGradient.m; path = "Source/Parsers/Parser Extensions/SVGKParserGradient.m"; sourceTree = "<group>"; };
-		CC36DC1BEAEC9669D644376451D696D8 /* CNNativeTabBarController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CNNativeTabBarController.swift; path = ../../../../../../../../ios/Classes/Views/CNNativeTabBarController.swift; sourceTree = "<group>"; };
 		CC6B8D98A22E7045510854E5B0A207AB /* SVGLinearGradientElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGLinearGradientElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGLinearGradientElement.m"; sourceTree = "<group>"; };
-		CFE2B0B569EC4938D3F0373A98066ECA /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
+		CCFD98FD112F25FDEE04E9F62986B149 /* integration_test.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = integration_test.modulemap; sourceTree = "<group>"; };
+		CEAB697ACAA019763B5FB2482FC6AACC /* CupertinoSegmentedControlFactory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CupertinoSegmentedControlFactory.swift; path = ../../../../../../../../ios/Classes/Factories/CupertinoSegmentedControlFactory.swift; sourceTree = "<group>"; };
 		CFE9920E1288D9EA97EEE3F73EA38D13 /* TinySVGTextAreaElement.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TinySVGTextAreaElement.h; path = "Source/DOM classes/Unported or Partial DOM/TinySVGTextAreaElement.h"; sourceTree = "<group>"; };
 		CFF062D85F4ADE7F3037F9010377E31E /* SVGKImage+CGContext.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "SVGKImage+CGContext.h"; path = "Source/Exporters/SVGKImage+CGContext.h"; sourceTree = "<group>"; };
 		CFF3F69F76181F1AA33025DEE28EC2E3 /* ImageCacheManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageCacheManager.swift; path = ../../../../../../../../ios/Classes/Utils/ImageCacheManager.swift; sourceTree = "<group>"; };
@@ -706,6 +738,8 @@
 		D25DB86F4D5F14D10CFA143359058D70 /* Element.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = Element.m; path = "Source/DOM classes/Core DOM/Element.m"; sourceTree = "<group>"; };
 		D3F6456B110A8B79EE6AA8BBCFEE5E64 /* SVGStyleElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGStyleElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGStyleElement.m"; sourceTree = "<group>"; };
 		D4CAFFE16E6004C1ADEF89E0C574CC16 /* CALayerWithChildHitTest.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CALayerWithChildHitTest.h; path = "Source/QuartzCore additions/CALayerWithChildHitTest.h"; sourceTree = "<group>"; };
+		D57EBBBC09A7503AAF9906A1FB3D4257 /* integration_test-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "integration_test-umbrella.h"; sourceTree = "<group>"; };
+		D5C229A4A278FA29B535557D707929EE /* cupertino_native_better-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "cupertino_native_better-umbrella.h"; sourceTree = "<group>"; };
 		D608780DD21331AAC22D1569A7A43532 /* Comment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = Comment.m; path = "Source/DOM classes/Core DOM/Comment.m"; sourceTree = "<group>"; };
 		D679EE2E5988158DA39C99D82F84F2AE /* SVGSVGElement.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGSVGElement.m; path = "Source/DOM classes/Unported or Partial DOM/SVGSVGElement.m"; sourceTree = "<group>"; };
 		D70F089A6A95ED4600296AF425F7697D /* SVGStyleElement.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGStyleElement.h; path = "Source/DOM classes/Unported or Partial DOM/SVGStyleElement.h"; sourceTree = "<group>"; };
@@ -724,7 +758,6 @@
 		DBE99FDC2801C0128C17EB05B912452E /* Document.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Document.h; path = "Source/DOM classes/Core DOM/Document.h"; sourceTree = "<group>"; };
 		DC1C1E86CF930B7015642FAB2C97CC92 /* SVGTextContentElement.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGTextContentElement.h; path = "Source/DOM classes/SVG-DOM/SVGTextContentElement.h"; sourceTree = "<group>"; };
 		DCBCF5B45A8296124EE4B903280AC320 /* Document+Mutable.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "Document+Mutable.h"; path = "Source/DOM classes/Core DOM/Document+Mutable.h"; sourceTree = "<group>"; };
-		DE18DE8C0872B2F1103DDB89ACF9E6C7 /* cupertino_native_better.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = cupertino_native_better.debug.xcconfig; sourceTree = "<group>"; };
 		DEC688578AD542450841E78B2B1CEE67 /* SVGKImageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGKImageView.m; path = Source/ImageViews/SVGKImageView.m; sourceTree = "<group>"; };
 		DEE9980925188D3F7C938CAE3B41B671 /* SVGKExporterUIImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVGKExporterUIImage.h; path = Source/Exporters/SVGKExporterUIImage.h; sourceTree = "<group>"; };
 		DFDB7DAAE2EABB12BAADFB1E32F4CF64 /* SVGKParserPatternsAndGradients.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVGKParserPatternsAndGradients.m; path = "Source/Parsers/Parser Extensions/SVGKParserPatternsAndGradients.m"; sourceTree = "<group>"; };
@@ -768,7 +801,8 @@
 		F6B7BE0BFB43297D3370A413005B1B9C /* SVGKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SVGKit.release.xcconfig; sourceTree = "<group>"; };
 		F7338F9D6014E616BDAD24A302B7ADBF /* Attr.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Attr.h; path = "Source/DOM classes/Core DOM/Attr.h"; sourceTree = "<group>"; };
 		F8437BE58881E63196CF1F80191B3E2F /* SVGKit */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SVGKit; path = SVGKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		F846739150D4F26835B6715818320147 /* SpotlightManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpotlightManager.swift; path = ../../../../../../../../ios/Classes/Utils/SpotlightManager.swift; sourceTree = "<group>"; };
+		F9BF5A1995A3EF62BB3E4BF8D7588E81 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		FA3CC813A00AF1837DCB3B6C66901DD6 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = ../../../../../../LICENSE; sourceTree = "<group>"; };
 		FAA47E129F76EFA1393C4410A2D9D77B /* StyleSheetList+Mutable.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "StyleSheetList+Mutable.h"; path = "Source/DOM classes/Core DOM/StyleSheetList+Mutable.h"; sourceTree = "<group>"; };
 		FB306DFDD818DDA9823D311B55AA7516 /* CALayer+RecursiveClone.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CALayer+RecursiveClone.h"; path = "Source/QuartzCore additions/CALayer+RecursiveClone.h"; sourceTree = "<group>"; };
 		FB9BC4C519D1C6900EFDAA6B38290EAA /* DDFileLogger+Internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "DDFileLogger+Internal.h"; path = "Sources/CocoaLumberjack/DDFileLogger+Internal.h"; sourceTree = "<group>"; };
@@ -788,16 +822,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				436FB29D9C49365945FB43F7C8EF82AB /* Foundation.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		1AF20F6FBAFAD5CB3F6FAE273E53532A /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				BB0164F61A2240E0F3B19340B27A1334 /* CoreText.framework in Frameworks */,
-				11ABAA838C48AF2E571739A401FBF880 /* Foundation.framework in Frameworks */,
-				4C7F7FCB48A4F94B893B76EFD4478142 /* QuartzCore.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -828,21 +852,29 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D9820023D98E18D2D8598140FD57D22E /* Foundation.framework in Frameworks */,
+				FC683CF06DA6DE2F5DAF4DEFA585FA2B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D37529713F6219C15572CE565F23780E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				898F57570FA3E297EA6915712A16B230 /* Foundation.framework in Frameworks */,
+				CE777A3D5F9030D78EBCEA607A828715 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE493CB363266FE0124A11F1A65CBFBB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		03C5C200A0787E300053CFA8F53CA094 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				D139877DA23946144205FBC91892F276 /* iOS */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		057A5F7E4D3BA0536F45F74CF94702DA /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
@@ -870,17 +902,7 @@
 			path = Shared;
 			sourceTree = "<group>";
 		};
-		0C05E7D8C2C0D956EDA36B5D1377F225 /* Flutter */ = {
-			isa = PBXGroup;
-			children = (
-				DFF3DCCA93AE2FB9A4BD2BF4CEC2F991 /* Pod */,
-				74714A9598E01AA98AEFC416017C3371 /* Support Files */,
-			);
-			name = Flutter;
-			path = ../Flutter;
-			sourceTree = "<group>";
-		};
-		1919536E176BEC3C17A54D71FF8C9174 /* ios */ = {
+		0CCB3C30F3E68264028DE49D42CD850A /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
 				FB2D0091CC1AC687E71DC0807D9097F1 /* .symlinks */,
@@ -889,26 +911,60 @@
 			path = ios;
 			sourceTree = "<group>";
 		};
-		211991145386E7B4EF2BFCCDE7EAB4E0 /* .. */ = {
+		0F144AB7779D13009527A2B2A0F63219 /* integration_test */ = {
 			isa = PBXGroup;
 			children = (
-				7AD09BD5B85384731F4369E6B504F8F8 /* example */,
+				E1D031E37018C9DCC87160A17F180B19 /* .. */,
+				4B736E0251BF543467D483EC6F4760E5 /* Pod */,
+				F4CEB24E40282B79248AA4C948BBD89F /* Support Files */,
 			);
-			name = ..;
-			path = ..;
+			name = integration_test;
+			path = ../.symlinks/plugins/integration_test/ios;
 			sourceTree = "<group>";
 		};
-		227E23CA87DA6D3FF1ECF74EA1DBA859 /* Classes */ = {
+		0FCDBD2A88708106CF0A1393B4DF88E5 /* ios */ = {
 			isa = PBXGroup;
 			children = (
-				A2ED0524F04EB8067CE49B6CA4F5CAE0 /* CupertinoNativePlugin.swift */,
-				D5BDF82CF31879F6C700D9EC0A14267C /* Factories */,
-				082E3790C26D6D835141EA63A19CF729 /* Shared */,
-				A332491973FA4896177CDA324FBDA5A5 /* Utils */,
-				77BD0BA1BE17BAFE3DE8509E4E278618 /* Views */,
+				5EA27AD2AEC63222FD87105CE3AD2DF8 /* integration_test */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		13F1DB8F7302F9131CC76A04A32E204A /* integration_test */ = {
+			isa = PBXGroup;
+			children = (
+				94CD497D901F169CAF6402C1584A2DD9 /* FLTIntegrationTestRunner.m */,
+				9E72906B489A1C22E8D3E05CBB756C8F /* IntegrationTestIosTest.m */,
+				7A1331D07F6C29B00F5E6F2ADACF6A92 /* IntegrationTestPlugin.m */,
+				2A6C128C5A2554F0195DB60FEEF8091B /* include */,
+			);
+			name = integration_test;
+			path = integration_test;
+			sourceTree = "<group>";
+		};
+		28E538BE7219BEFDF11166440C2E8B29 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				986AF6DBDD5B6A86D8D23C8E24C8F894 /* CupertinoNativePlugin.swift */,
+				EFF5F82FF5DC2997F9D767511AC39FB4 /* Factories */,
+				4A05715E07A32B66D1A93C152911A091 /* Shared */,
+				DD861E4AEE8E947AAFEEE402C1853A95 /* Utils */,
+				7EA052BBDDC69B61DE09DA42C14BCB05 /* Views */,
 			);
 			name = Classes;
 			path = Classes;
+			sourceTree = "<group>";
+		};
+		2A6C128C5A2554F0195DB60FEEF8091B /* include */ = {
+			isa = PBXGroup;
+			children = (
+				426436CA9576AEA83010DA065EF9E728 /* FLTIntegrationTestRunner.h */,
+				04AC15088C3829E80851698F13B07FF5 /* IntegrationTestIosTest.h */,
+				B243559166003CECB0F6FC3716621A90 /* IntegrationTestPlugin.h */,
+			);
+			name = include;
+			path = include;
 			sourceTree = "<group>";
 		};
 		2DB8426A477BA92773F00012EBA84D53 /* Targets Support Files */ = {
@@ -920,13 +976,13 @@
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		30C45854D9482A7B3778C28024D36F34 /* Development Pods */ = {
+		3404132819A9684CD93ECDB07C641871 /* .symlinks */ = {
 			isa = PBXGroup;
 			children = (
-				CFFA2ADA91750A0304DF45D5F29FEAE9 /* cupertino_native_better */,
-				0C05E7D8C2C0D956EDA36B5D1377F225 /* Flutter */,
+				E64DABBA1C47417E3ADFB4389182F91E /* plugins */,
 			);
-			name = "Development Pods";
+			name = .symlinks;
+			path = .symlinks;
 			sourceTree = "<group>";
 		};
 		3B7F2311A4A37930450607FEA112CA0D /* Pods */ = {
@@ -941,8 +997,55 @@
 		3E859CBBA3C180FFEA607D1B949AFCE6 /* Pod */ = {
 			isa = PBXGroup;
 			children = (
-				4DC96B6303013B6B1C970B05C1032FBA /* cupertino_native_better.podspec */,
-				9143A7BF794A08C59FFC114FC599E2C8 /* LICENSE */,
+				436B550C70DC427A7ED5B82C7FEDECD9 /* .. */,
+			);
+			name = ..;
+			path = ../../../../../../ios;
+			sourceTree = "<group>";
+		};
+		436B550C70DC427A7ED5B82C7FEDECD9 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6F85AFC01ABC821FE2B11CA1682C00FE /* example */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		43BB907ECBA093AAB1AB5DE4EE3BF076 /* cupertino_native_better */ = {
+			isa = PBXGroup;
+			children = (
+				5C5A59A0D4B8B11E57D132B1F41BF386 /* ios */,
+			);
+			name = cupertino_native_better;
+			path = cupertino_native_better;
+			sourceTree = "<group>";
+		};
+		4A05715E07A32B66D1A93C152911A091 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A43C6C13CC50773F8410A35247F762EB /* GlassButtonConfig.swift */,
+				F2164B252BE87DCFE9C71A39D9B4B857 /* SliderShared.swift */,
+				C51B0685D60AC555690B8E4BFF18F7B5 /* SwitchShared.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4B736E0251BF543467D483EC6F4760E5 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				BFF93843B25361F6FF30C56D408D6994 /* integration_test.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		535FB990B93E943F1250FE7413102570 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				BCE71F946BBEAF85AEF799B8B80B27DD /* cupertino_native_better */,
+				F24CB461FA7C833369D3BC1B233A5B07 /* Flutter */,
+				0F144AB7779D13009527A2B2A0F63219 /* integration_test */,
 			);
 			name = Pod;
 			sourceTree = "<group>";
@@ -964,13 +1067,58 @@
 			path = "Target Support Files/Pods-RunnerTests";
 			sourceTree = "<group>";
 		};
-		6D20673B34FDA024DE8C98A6C843A19C /* plugins */ = {
+		573FCF71016880ABFAF05C971F5662F7 /* example */ = {
 			isa = PBXGroup;
 			children = (
-				D068FCD1BB35AD44390404116AFAE837 /* cupertino_native_better */,
+				7CAB0591FCBDE0196306956C19CA94C0 /* ios */,
 			);
-			name = plugins;
-			path = plugins;
+			name = example;
+			path = example;
+			sourceTree = "<group>";
+		};
+		5C5A59A0D4B8B11E57D132B1F41BF386 /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				28E538BE7219BEFDF11166440C2E8B29 /* Classes */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		5EA27AD2AEC63222FD87105CE3AD2DF8 /* integration_test */ = {
+			isa = PBXGroup;
+			children = (
+				5ED19949765E76C1F48397438A704850 /* Sources */,
+			);
+			name = integration_test;
+			path = integration_test;
+			sourceTree = "<group>";
+		};
+		5ED19949765E76C1F48397438A704850 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				13F1DB8F7302F9131CC76A04A32E204A /* integration_test */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		6C3A392D5C2F87BA79BF0045C9477A52 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				DF563384ED6882C57CF9396F57E6EB34 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		6F85AFC01ABC821FE2B11CA1682C00FE /* example */ = {
+			isa = PBXGroup;
+			children = (
+				B61E32F2769354696ABA12C9A775EF86 /* ios */,
+			);
+			name = example;
+			path = example;
 			sourceTree = "<group>";
 		};
 		722C8345EDA92F26598BF7A346B1BBA7 /* CocoaLumberjack */ = {
@@ -983,7 +1131,34 @@
 			path = CocoaLumberjack;
 			sourceTree = "<group>";
 		};
-		74714A9598E01AA98AEFC416017C3371 /* Support Files */ = {
+		74249BCA8DE8B82612DE04A0D5DA4FAB /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6C3A392D5C2F87BA79BF0045C9477A52 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		7B06904CACCDAC9378D30CFE437DC2CF /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				74249BCA8DE8B82612DE04A0D5DA4FAB /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		7CAB0591FCBDE0196306956C19CA94C0 /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				90D730D24268D4991B28CA1F593DA001 /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		7EA052BBDDC69B61DE09DA42C14BCB05 /* Views */ = {
 			isa = PBXGroup;
 			children = (
 				A005BBDDAE5D7238081A14194867070A /* Flutter.debug.xcconfig */,
@@ -993,33 +1168,10 @@
 			path = "../Pods/Target Support Files/Flutter";
 			sourceTree = "<group>";
 		};
-		77BD0BA1BE17BAFE3DE8509E4E278618 /* Views */ = {
+		83800D59DACDEB2362F50DA6B5BE8102 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				CC36DC1BEAEC9669D644376451D696D8 /* CNNativeTabBarController.swift */,
-				7309C904924935908EEE36B37C8E0837 /* CupertinoButtonPlatformView.swift */,
-				46B0309CE7A9C35F6DF35066BDFE84FC /* CupertinoIconPlatformView.swift */,
-				F68E02F28B78EDE80FA97616BD25D3C6 /* CupertinoPopupMenuButtonPlatformView.swift */,
-				85C0392560457F617334DC02A0A229E4 /* CupertinoSearchBarPlatformView.swift */,
-				50AAD7011914BA3925E53854FE50356A /* CupertinoSegmentedControlPlatformView.swift */,
-				B8E58FE6A76264F638E748966BF3922F /* CupertinoSliderPlatformView.swift */,
-				4A44E5B47B23E16907962A93FB20A088 /* CupertinoSwitchPlatformView.swift */,
-				585A4CA763A537597EE336A4A45E7AC2 /* CupertinoTabBarPlatformView.swift */,
-				B52B3A9CDFA1605A66241C837BE419A5 /* CupertinoTabBarSearchView.swift */,
-				01FBC4D4945CAB22A15A246D18AD4A6D /* CupertinoTabBarSwiftUI.swift */,
-				3D01D2E1C9EB3D18A0FA7406DF4EA39F /* FloatingIslandPlatformView.swift */,
-				3B476D0A728D2C9965D7C26B3B760BD4 /* GlassButtonGroupView.swift */,
-				3E56432556AA655B9F17CA78968BE79E /* GlassButtonSwiftUI.swift */,
-				423FE8A95B7B85FEF599165586AA0BCA /* LiquidGlassContainerView.swift */,
-			);
-			name = Views;
-			path = Views;
-			sourceTree = "<group>";
-		};
-		7AD09BD5B85384731F4369E6B504F8F8 /* example */ = {
-			isa = PBXGroup;
-			children = (
-				1919536E176BEC3C17A54D71FF8C9174 /* ios */,
+				9CB337E052C772218581AD75226261E6 /* cupertino_native_better */,
 			);
 			name = example;
 			path = example;
@@ -1048,17 +1200,42 @@
 			path = "../Target Support Files/SVGKit";
 			sourceTree = "<group>";
 		};
-		A332491973FA4896177CDA324FBDA5A5 /* Utils */ = {
+		90D730D24268D4991B28CA1F593DA001 /* .symlinks */ = {
 			isa = PBXGroup;
 			children = (
-				684FCAF92A9CAF3644EA9F34B1A87B64 /* GlassEffect.swift */,
-				CFF3F69F76181F1AA33025DEE28EC2E3 /* ImageCacheManager.swift */,
-				EC7BB16298B6FFF0CB2B3EEEC8EB721E /* ImageUtils.swift */,
-				F846739150D4F26835B6715818320147 /* SpotlightManager.swift */,
-				D199A5B0988174786C87565EEBF3A07C /* SVGImageLoader.swift */,
+				B7B025953AC49D6B89D44C06CD00A429 /* plugins */,
 			);
-			name = Utils;
-			path = Utils;
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		9CB337E052C772218581AD75226261E6 /* cupertino_native_better */ = {
+			isa = PBXGroup;
+			children = (
+				573FCF71016880ABFAF05C971F5662F7 /* example */,
+			);
+			name = cupertino_native_better;
+			path = cupertino_native_better;
+			sourceTree = "<group>";
+		};
+		A976687A686C564DFB11A0DA23F5817A /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				7B06904CACCDAC9378D30CFE437DC2CF /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		AA4E25A99CCDD287E65872E82C7D3C00 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				5D0EB1ED5A2036A7DA73A8A8C0EA14CC /* CoreText.framework */,
+				F9BF5A1995A3EF62BB3E4BF8D7588E81 /* Foundation.framework */,
+				D0DA200C327E7F0F711BCD32FD18B038 /* QuartzCore.framework */,
+				1A86D9B67CC51CC42CC68D099C1053B9 /* UIKit.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		AC145A9682FEA94707C77C70B910BA2D /* SVGKit */ = {
@@ -1310,28 +1487,22 @@
 			path = SVGKit;
 			sourceTree = "<group>";
 		};
-		AC850AA3818C3C6638273AC3C5C1684D /* .. */ = {
+		B61E32F2769354696ABA12C9A775EF86 /* ios */ = {
 			isa = PBXGroup;
 			children = (
-				211991145386E7B4EF2BFCCDE7EAB4E0 /* .. */,
+				3404132819A9684CD93ECDB07C641871 /* .symlinks */,
 			);
-			name = ..;
-			path = ../../../../../../ios;
+			name = ios;
+			path = ios;
 			sourceTree = "<group>";
 		};
-		AE7F030F47B70A69E539F8673A9F9BF0 /* Support Files */ = {
+		B7B025953AC49D6B89D44C06CD00A429 /* plugins */ = {
 			isa = PBXGroup;
 			children = (
-				C75872ECE4CE8D76AE38EFC325D3C409 /* cupertino_native_better.modulemap */,
-				2F3DFBC1EE6BF6D462D3B1319CAF0E09 /* cupertino_native_better-dummy.m */,
-				385CB59A1B0814B2BF1B7981AAE4EDBA /* cupertino_native_better-Info.plist */,
-				9D6053EB655CFE7467C34F1E5AD58418 /* cupertino_native_better-prefix.pch */,
-				491F96EFB6C7802A62B25D792C4FD453 /* cupertino_native_better-umbrella.h */,
-				DE18DE8C0872B2F1103DDB89ACF9E6C7 /* cupertino_native_better.debug.xcconfig */,
-				D86F8C0D6C764807B19662220BEBB903 /* cupertino_native_better.release.xcconfig */,
+				DB7F954060067C68E8EB7E723F58B76D /* integration_test */,
 			);
-			name = "Support Files";
-			path = "../../../../Pods/Target Support Files/cupertino_native_better";
+			name = plugins;
+			path = plugins;
 			sourceTree = "<group>";
 		};
 		BA296C11231A3084F1D886E1FAE4717E /* Products */ = {
@@ -1401,18 +1572,7 @@
 			);
 			sourceTree = "<group>";
 		};
-		CFFA2ADA91750A0304DF45D5F29FEAE9 /* cupertino_native_better */ = {
-			isa = PBXGroup;
-			children = (
-				AC850AA3818C3C6638273AC3C5C1684D /* .. */,
-				3E859CBBA3C180FFEA607D1B949AFCE6 /* Pod */,
-				AE7F030F47B70A69E539F8673A9F9BF0 /* Support Files */,
-			);
-			name = cupertino_native_better;
-			path = ../.symlinks/plugins/cupertino_native_better/ios;
-			sourceTree = "<group>";
-		};
-		D068FCD1BB35AD44390404116AFAE837 /* cupertino_native_better */ = {
+		D7A438C7ECC74FA9ED457575BBCBAC11 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				7BD266C872AA40D727DBEC6ACE929C45 /* ios */,
@@ -1421,7 +1581,16 @@
 			path = cupertino_native_better;
 			sourceTree = "<group>";
 		};
-		D139877DA23946144205FBC91892F276 /* iOS */ = {
+		DB7F954060067C68E8EB7E723F58B76D /* integration_test */ = {
+			isa = PBXGroup;
+			children = (
+				0FCDBD2A88708106CF0A1393B4DF88E5 /* ios */,
+			);
+			name = integration_test;
+			path = integration_test;
+			sourceTree = "<group>";
+		};
+		DD861E4AEE8E947AAFEEE402C1853A95 /* Utils */ = {
 			isa = PBXGroup;
 			children = (
 				3F75D7233D9BCB3A30A5B72BEC47B3E8 /* CoreText.framework */,
@@ -1431,7 +1600,25 @@
 			name = iOS;
 			sourceTree = "<group>";
 		};
-		D5BDF82CF31879F6C700D9EC0A14267C /* Factories */ = {
+		DF563384ED6882C57CF9396F57E6EB34 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				83800D59DACDEB2362F50DA6B5BE8102 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		E1D031E37018C9DCC87160A17F180B19 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				A976687A686C564DFB11A0DA23F5817A /* .. */,
+			);
+			name = ..;
+			path = ../../../../../../../flutter/packages/integration_test/ios/integration_test/Sources;
+			sourceTree = "<group>";
+		};
+		E54DF1E35A178688962C42BC6DC922DD /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
 				0B94B965DD25BC294D91D90C0B60FE89 /* CupertinoButtonFactory.swift */,
@@ -1476,13 +1663,48 @@
 			path = "Target Support Files/Pods-Runner";
 			sourceTree = "<group>";
 		};
-		FB2D0091CC1AC687E71DC0807D9097F1 /* .symlinks */ = {
+		EFF5F82FF5DC2997F9D767511AC39FB4 /* Factories */ = {
 			isa = PBXGroup;
 			children = (
-				6D20673B34FDA024DE8C98A6C843A19C /* plugins */,
+				09575FF3FACB9F50AA2C225C6F0B1E91 /* CupertinoButtonFactory.swift */,
+				92C9CA506EB4702FD82AE2E1F59773BD /* CupertinoGlassButtonGroupFactory.swift */,
+				C11BB0A80D2F59E153E74119E558B5CE /* CupertinoIconFactory.swift */,
+				2784409DCA6D7E0DE1A7E9CF2BA80D85 /* CupertinoPopupMenuButtonFactory.swift */,
+				1E51BA1DF36CE7F4FD91FCBA0781FC25 /* CupertinoSearchBarFactory.swift */,
+				CEAB697ACAA019763B5FB2482FC6AACC /* CupertinoSegmentedControlFactory.swift */,
+				EF850A2D985A082C6E4FEAACE4368766 /* CupertinoSliderFactory.swift */,
+				604B59E98483349F35B12497528F1BED /* CupertinoSwitchFactory.swift */,
+				1A7E9E36C9195567DC45529668EC3989 /* CupertinoTabBarFactory.swift */,
+				FE79898DD872459F6818081EFCA2A035 /* FloatingIslandFactory.swift */,
+				4D18028E8A7CC9BAC132F7512A878CE3 /* LiquidGlassContainerFactory.swift */,
 			);
-			name = .symlinks;
-			path = .symlinks;
+			name = Factories;
+			path = Factories;
+			sourceTree = "<group>";
+		};
+		F24CB461FA7C833369D3BC1B233A5B07 /* Flutter */ = {
+			isa = PBXGroup;
+			children = (
+				07161BCC4F638124445C71FCAB18A510 /* Pod */,
+				E54DF1E35A178688962C42BC6DC922DD /* Support Files */,
+			);
+			name = Flutter;
+			path = ../Flutter;
+			sourceTree = "<group>";
+		};
+		F4CEB24E40282B79248AA4C948BBD89F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				CCFD98FD112F25FDEE04E9F62986B149 /* integration_test.modulemap */,
+				C4C653B6D84A09AAE389E3D85F9BB10E /* integration_test-dummy.m */,
+				3B8966D7413205B898AA0127D7694834 /* integration_test-Info.plist */,
+				7BA8EFC410259111CD07696B47D62CB8 /* integration_test-prefix.pch */,
+				D57EBBBC09A7503AAF9906A1FB3D4257 /* integration_test-umbrella.h */,
+				6E399DAD60D4A354E3091151831E60E5 /* integration_test.debug.xcconfig */,
+				537A7EDB4C11796AC5F6C68937036DA7 /* integration_test.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../../Pods/Target Support Files/integration_test";
 			sourceTree = "<group>";
 		};
 		FD262FA5C98F509E282334685538A43F /* Resources */ = {
@@ -1678,7 +1900,18 @@
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				281AC6128D720492AE9BF5D8252C931D /* Pods-Runner-umbrella.h in Headers */,
+				9572D5F85F03BD01E8D2140E3D039C31 /* FLTIntegrationTestRunner.h in Headers */,
+				D3161FF34F8E2B45AD80A7B9450BE18B /* integration_test-umbrella.h in Headers */,
+				2B366C50BD9AD3A8DDA32BAB4F8F3D1A /* IntegrationTestIosTest.h in Headers */,
+				6A75C5318FFD11A65720BAC4EF47F3DF /* IntegrationTestPlugin.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F8B0CDD83D564EF7785FB410052B1CA9 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A0A7A4773E7A27949B54F69A4D83C5C /* cupertino_native_better-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1695,11 +1928,11 @@
 /* Begin PBXNativeTarget section */
 		276021C4482165D46E0CBBEFB822FE95 /* CocoaLumberjack-CocoaLumberjackPrivacy */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E8CC45C5CC31AE7F4675E269BB55427C /* Build configuration list for PBXNativeTarget "CocoaLumberjack-CocoaLumberjackPrivacy" */;
+			buildConfigurationList = FE617956E63C80B3DCC58E1D99EC1EF0 /* Build configuration list for PBXNativeTarget "CocoaLumberjack-CocoaLumberjackPrivacy" */;
 			buildPhases = (
-				6E5A0E01C0254333CBBD094BA983DD0B /* Sources */,
-				772AA65AA3DBF3B5944561B6D6093D27 /* Frameworks */,
-				4F92CB609658F5F73A50374D7C974D9C /* Resources */,
+				B6F956C97197A8092238C44F9F79D7C9 /* Sources */,
+				EE493CB363266FE0124A11F1A65CBFBB /* Frameworks */,
+				D2FC381B7B15406BC3B3BF5804A32566 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -1722,7 +1955,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				C395E43F500FD316C2416B863A01180C /* PBXTargetDependency */,
+				D44D014AB7F7B8C7B4BB396AC259E4BE /* PBXTargetDependency */,
 			);
 			name = "Pods-RunnerTests";
 			productName = Pods_RunnerTests;
@@ -1741,14 +1974,34 @@
 			buildRules = (
 			);
 			dependencies = (
-				E59558905CC9E9763F3B631BD7FAA360 /* PBXTargetDependency */,
-				89D403BD1151889DC5FE7D3BF02CF087 /* PBXTargetDependency */,
-				163684A0354D8CD77F2BD3A601AA9AF8 /* PBXTargetDependency */,
-				8284A966C63C737EAF2EAA880C1ECFDB /* PBXTargetDependency */,
+				96B1B7056726DB46606BB286E1AC99C6 /* PBXTargetDependency */,
+				E8A03167CA94E305156415604DEB116B /* PBXTargetDependency */,
+				D4ECE005387AAAD1029BCBB078AA524E /* PBXTargetDependency */,
+				97AA12D7A1FBA0A390A4D6C7E5ADAE93 /* PBXTargetDependency */,
+				E6A4B722EFDCF3B8027541665EF0C070 /* PBXTargetDependency */,
 			);
 			name = "Pods-Runner";
 			productName = Pods_Runner;
 			productReference = 669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */;
+			productType = "com.apple.product-type.framework";
+		};
+		ADE86197C9EC7D5D7AB212E24AE13395 /* integration_test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C8A366432015022E0B3BEDAEC0168D7E /* Build configuration list for PBXNativeTarget "integration_test" */;
+			buildPhases = (
+				F4ADE2337A6718C5688929BDDE859230 /* Headers */,
+				34385A7E8FBAE22793A2738188560FDF /* Sources */,
+				D37529713F6219C15572CE565F23780E /* Frameworks */,
+				65794A8FCF723FDAECE2B48E7537684A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				90A31ED27CF7E134DFECF3B6784874B6 /* PBXTargetDependency */,
+			);
+			name = integration_test;
+			productName = integration_test;
+			productReference = 5B707EA37CBC3DFDABC9D9DFAD54F4BD /* integration_test */;
 			productType = "com.apple.product-type.framework";
 		};
 		B537A1FD6BC67DF7FE8C2B34E5CE6F19 /* SVGKit */ = {
@@ -1763,7 +2016,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				8AD90235616B5326B2C8336E1C95A55D /* PBXTargetDependency */,
+				09B7EF6E1D85652F672E1C04FD012BE2 /* PBXTargetDependency */,
 			);
 			name = SVGKit;
 			productName = SVGKit;
@@ -1782,7 +2035,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				5ED9FFAB60EF6C88C629127B4C9BDACE /* PBXTargetDependency */,
+				2C0415F3E0A01C63A5617D8B101FFCC1 /* PBXTargetDependency */,
 			);
 			name = CocoaLumberjack;
 			productName = CocoaLumberjack;
@@ -1801,8 +2054,8 @@
 			buildRules = (
 			);
 			dependencies = (
-				AF014AD22E0F800CF284820D00397918 /* PBXTargetDependency */,
-				5423CF7D260CFBE35306A06EE5703224 /* PBXTargetDependency */,
+				A12CD3888662DDA13ACEC8303F92CD2B /* PBXTargetDependency */,
+				ED65832242CC7F675E7AD73C3E74E846 /* PBXTargetDependency */,
 			);
 			name = cupertino_native_better;
 			productName = cupertino_native_better;
@@ -1860,10 +2113,18 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		79D04C2F271291445481B9F8864FED07 /* Resources */ = {
+		A83921B862034F84A665539C2F3A19EB /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE08057F6BE0D8DDD37046810AFA8235 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C178C36D499F145C16049B3F6616D3CE /* CocoaLumberjack-CocoaLumberjackPrivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1875,10 +2136,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		D2206E8AF59AABA9329B80EC7815EA17 /* Resources */ = {
+		D2FC381B7B15406BC3B3BF5804A32566 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E75C2B3914EF9EF16E865B5CB25ABCEA /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1947,14 +2209,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				00DBB1ED94A9010D50C6B2A1AD554882 /* FLTIntegrationTestRunner.m in Sources */,
+				8A655B581F2FFA1A700C0AA32E29941E /* integration_test-dummy.m in Sources */,
+				424A3856870B75AF4575AE0D86F98A4D /* IntegrationTestIosTest.m in Sources */,
+				A29890D9FBB929DC034C2003F46819E5 /* IntegrationTestPlugin.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B3F7A786665003A53861D75B904A19A2 /* Sources */ = {
+		B6F956C97197A8092238C44F9F79D7C9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				85BEB5341ECE215FCAB205B6E7B05E7E /* Pods-Runner-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2093,62 +2358,114 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E687045D5562CB4FB469E88FEE2560DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC394025E91768C14DE09A97119E1E23 /* cupertino_native_better-dummy.m in Sources */,
+				10ADF7C498EAA010AA26BC9C0DBA9C95 /* CupertinoButtonFactory.swift in Sources */,
+				F37730E5596B1154C7C644F0B78BF040 /* CupertinoButtonPlatformView.swift in Sources */,
+				E54F6E6A367566A29221DA5210464F94 /* CupertinoGlassButtonGroupFactory.swift in Sources */,
+				01E2AE54B3D09A584570BBAA0701B1C3 /* CupertinoIconFactory.swift in Sources */,
+				2ABF65C61917A66FC73E28E2B8E35DA5 /* CupertinoIconPlatformView.swift in Sources */,
+				39B14ABBB30655176D7E115C748DEC4D /* CupertinoNativePlugin.swift in Sources */,
+				A04F35EF9621001E257BB4FA0AA04464 /* CupertinoPopupMenuButtonFactory.swift in Sources */,
+				CE0DCF512EDAB94474E93F4C49E4A684 /* CupertinoPopupMenuButtonPlatformView.swift in Sources */,
+				407AC1F33EE3CA929D97B7622C1636F4 /* CupertinoSearchBarFactory.swift in Sources */,
+				99469E98907F2885D1F9C467E89EE604 /* CupertinoSearchBarPlatformView.swift in Sources */,
+				B013A11E1E480C6137B74C4957CA7103 /* CupertinoSegmentedControlFactory.swift in Sources */,
+				91755B3F0D32D1A27705DA818EAABA5E /* CupertinoSegmentedControlPlatformView.swift in Sources */,
+				F0B5F09A184374E75F6B3C417B3F27C4 /* CupertinoSliderFactory.swift in Sources */,
+				CE189AD734EAF09BBEF747F07D35E6F4 /* CupertinoSliderPlatformView.swift in Sources */,
+				98E6AEF724D6D6C8E5B7B4F3D40F29F4 /* CupertinoSwitchFactory.swift in Sources */,
+				ABD5D821E35C71F18E0D5F9E172EF00E /* CupertinoSwitchPlatformView.swift in Sources */,
+				8636CD95DDB402458BAC43F3B2E16DB1 /* CupertinoTabBarFactory.swift in Sources */,
+				B0C7B23096E3C29D531B845EAF38716B /* CupertinoTabBarPlatformView.swift in Sources */,
+				A73CEE8ED5E61660E9C62B0AC3B55A1B /* CupertinoTabBarSearchView.swift in Sources */,
+				A4DC4A56A9BF1F595C7CE81CCF765EE6 /* FloatingIslandFactory.swift in Sources */,
+				EE409B2B42A7E8A19C9CF6E90FFB0D1F /* FloatingIslandPlatformView.swift in Sources */,
+				B5D6D110118079F502661AF69FD5468F /* GlassButtonConfig.swift in Sources */,
+				89863C7C962F380B494F41BD947C2291 /* GlassButtonGroupView.swift in Sources */,
+				B2564F75772183B5EEC9C73810004EB4 /* GlassButtonSwiftUI.swift in Sources */,
+				3AD20868F3268BB73C1C46F1F2623AEF /* ImageCacheManager.swift in Sources */,
+				50B922F6784E586716F6316342C50590 /* ImageUtils.swift in Sources */,
+				A965EF651B29E6B92C67E10417221FE6 /* LiquidGlassContainerFactory.swift in Sources */,
+				0CD18610752A302A565B212DFDF1369D /* LiquidGlassContainerView.swift in Sources */,
+				25DBE974DC90747F421165DB04E2EC04 /* SliderShared.swift in Sources */,
+				1B2D5254E3A1CC426A2A072E3B93631F /* SpotlightManager.swift in Sources */,
+				212591AD45170673A610A6F1CAA70337 /* SVGImageLoader.swift in Sources */,
+				35F14FB830E327A428DD9D4D935871C4 /* SwitchShared.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		163684A0354D8CD77F2BD3A601AA9AF8 /* PBXTargetDependency */ = {
+		09B7EF6E1D85652F672E1C04FD012BE2 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = SVGKit;
-			target = B537A1FD6BC67DF7FE8C2B34E5CE6F19 /* SVGKit */;
-			targetProxy = 84A17694155BD13209DA071F78A46E53 /* PBXContainerItemProxy */;
+			name = CocoaLumberjack;
+			target = E95654B155D25890BE8E26081FCA8265 /* CocoaLumberjack */;
+			targetProxy = A03AF982D4BF8F98340890792023728C /* PBXContainerItemProxy */;
 		};
-		5423CF7D260CFBE35306A06EE5703224 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = SVGKit;
-			target = B537A1FD6BC67DF7FE8C2B34E5CE6F19 /* SVGKit */;
-			targetProxy = E7BD497587CF15D1D6863801214C7355 /* PBXContainerItemProxy */;
-		};
-		5ED9FFAB60EF6C88C629127B4C9BDACE /* PBXTargetDependency */ = {
+		2C0415F3E0A01C63A5617D8B101FFCC1 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "CocoaLumberjack-CocoaLumberjackPrivacy";
 			target = 276021C4482165D46E0CBBEFB822FE95 /* CocoaLumberjack-CocoaLumberjackPrivacy */;
-			targetProxy = 7280EA460019EFC91B15B0226633D259 /* PBXContainerItemProxy */;
+			targetProxy = C5F5D8E49EA64B225CBAEBCF3DCEA6F6 /* PBXContainerItemProxy */;
 		};
-		8284A966C63C737EAF2EAA880C1ECFDB /* PBXTargetDependency */ = {
+		90A31ED27CF7E134DFECF3B6784874B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = D6053E78F02DB9C80C34254DB08E05C5 /* PBXContainerItemProxy */;
+		};
+		96B1B7056726DB46606BB286E1AC99C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CocoaLumberjack;
+			target = E95654B155D25890BE8E26081FCA8265 /* CocoaLumberjack */;
+			targetProxy = 6F92E914108783973DA524E51A84DFD6 /* PBXContainerItemProxy */;
+		};
+		97AA12D7A1FBA0A390A4D6C7E5ADAE93 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = cupertino_native_better;
 			target = EDCE3843D7663ACDA3406FFAC4F448D2 /* cupertino_native_better */;
-			targetProxy = 3F5B5A846D42A38749933AC61F134BDB /* PBXContainerItemProxy */;
+			targetProxy = DEAFEED5358281D41FAFB331DD3A82FF /* PBXContainerItemProxy */;
 		};
-		89D403BD1151889DC5FE7D3BF02CF087 /* PBXTargetDependency */ = {
+		A12CD3888662DDA13ACEC8303F92CD2B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = Flutter;
 			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
-			targetProxy = 753F84A31050EC712233586102FB452F /* PBXContainerItemProxy */;
+			targetProxy = B0F7D74EE2A318A1C61BF5132EFE524F /* PBXContainerItemProxy */;
 		};
-		8AD90235616B5326B2C8336E1C95A55D /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = CocoaLumberjack;
-			target = E95654B155D25890BE8E26081FCA8265 /* CocoaLumberjack */;
-			targetProxy = 738D5EE63834AE2147D13DA3F956F386 /* PBXContainerItemProxy */;
-		};
-		AF014AD22E0F800CF284820D00397918 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = Flutter;
-			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
-			targetProxy = C971AE49AE496D2AD6797479A348B110 /* PBXContainerItemProxy */;
-		};
-		C395E43F500FD316C2416B863A01180C /* PBXTargetDependency */ = {
+		D44D014AB7F7B8C7B4BB396AC259E4BE /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "Pods-Runner";
 			target = 8B74B458B450D74B75744B87BD747314 /* Pods-Runner */;
-			targetProxy = F9D5A4EEEA1C3A60B66F343986481579 /* PBXContainerItemProxy */;
+			targetProxy = 5295589B640EDC2B4BAF840E1B80778A /* PBXContainerItemProxy */;
 		};
-		E59558905CC9E9763F3B631BD7FAA360 /* PBXTargetDependency */ = {
+		D4ECE005387AAAD1029BCBB078AA524E /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = CocoaLumberjack;
-			target = E95654B155D25890BE8E26081FCA8265 /* CocoaLumberjack */;
-			targetProxy = C4AA334FA415D782818FD6A14AB53B03 /* PBXContainerItemProxy */;
+			name = SVGKit;
+			target = B537A1FD6BC67DF7FE8C2B34E5CE6F19 /* SVGKit */;
+			targetProxy = C480A93509BBEDDC93A4E4BA20FF5C89 /* PBXContainerItemProxy */;
+		};
+		E6A4B722EFDCF3B8027541665EF0C070 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = integration_test;
+			target = ADE86197C9EC7D5D7AB212E24AE13395 /* integration_test */;
+			targetProxy = C0EC68EA3B30D9407FD38B006F608FE7 /* PBXContainerItemProxy */;
+		};
+		E8A03167CA94E305156415604DEB116B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = 96C6F9CFFAA6EF0F44232E30828F762F /* PBXContainerItemProxy */;
+		};
+		ED65832242CC7F675E7AD73C3E74E846 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SVGKit;
+			target = B537A1FD6BC67DF7FE8C2B34E5CE6F19 /* SVGKit */;
+			targetProxy = 23D7EF7CE0319BBD181C75B0357CC28E /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -2195,7 +2512,7 @@
 		};
 		20A01E385C26681EC626CA1AF9D04BAF /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 728A5ED1DD60BAC8C8F382A87B976F84 /* Pods-Runner.debug.xcconfig */;
+			baseConfigurationReference = 537A7EDB4C11796AC5F6C68937036DA7 /* integration_test.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -2214,11 +2531,11 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
 					"$(inherited)",
 				);
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
@@ -2271,11 +2588,11 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
 					"$(inherited)",
 				);
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
@@ -2364,9 +2681,30 @@
 			};
 			name = Debug;
 		};
-		32C6B682B48541867573635DF7E9800B /* Release */ = {
+		378C75C22F113F600DEB2F4EB47C4DE3 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F6B7BE0BFB43297D3370A413005B1B9C /* SVGKit.release.xcconfig */;
+			baseConfigurationReference = 748C3BF6D24E8B8BEB55264F6214F981 /* CocoaLumberjack.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CocoaLumberjack";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = CocoaLumberjack;
+				INFOPLIST_FILE = "Target Support Files/CocoaLumberjack/ResourceBundle-CocoaLumberjackPrivacy-CocoaLumberjack-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = CocoaLumberjackPrivacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		386AC04547EE6FE3A4080B5C256377EE /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 537A7EDB4C11796AC5F6C68937036DA7 /* integration_test.release.xcconfig */;
 			buildSettings = {
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -2378,7 +2716,17 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/SVGKit/SVGKit-prefix.pch";
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/integration_test/integration_test-prefix.pch";
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Target Support Files/SVGKit/SVGKit-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
@@ -2463,11 +2811,11 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
 					"$(inherited)",
 				);
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests-Info.plist";
@@ -2586,11 +2934,11 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
 					"$(inherited)",
 				);
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests-Info.plist";
@@ -2662,11 +3010,11 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
 					"$(inherited)",
 				);
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
@@ -2698,9 +3046,48 @@
 			};
 			name = Release;
 		};
-		749CBFCF734C39367197DACBA3000734 /* Profile */ = {
+		66AB2934750D40AD8076557987F1C242 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D86F8C0D6C764807B19662220BEBB903 /* cupertino_native_better.release.xcconfig */;
+			baseConfigurationReference = 7B5303BECA2A6142C6A99B312C486D6D /* Flutter.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		69388B192496D345BD3AAC60DF1D74C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2C6D8E10DD448D9AE9A92C40416856B1 /* CocoaLumberjack.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CocoaLumberjack";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = CocoaLumberjack;
+				INFOPLIST_FILE = "Target Support Files/CocoaLumberjack/ResourceBundle-CocoaLumberjackPrivacy-CocoaLumberjack-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_NAME = CocoaLumberjackPrivacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		808E06A27528509B086BB928A2D674DC /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0BC77D1FF4C93CBB034DAECC31AF5FC6 /* cupertino_native_better.release.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
@@ -2717,11 +3104,11 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
 					"$(inherited)",
 				);
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
 					"$(inherited)",
 				);
 				GCC_PREFIX_HEADER = "Target Support Files/cupertino_native_better/cupertino_native_better-prefix.pch";
@@ -2776,11 +3163,11 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
 					"$(inherited)",
 				);
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/mac/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests-Info.plist";
@@ -2811,6 +3198,63 @@
 				VERSION_INFO_PREFIX = "";
 			};
 			name = Profile;
+		};
+		87093DA8E2E6B29134C23E2F78EEBC2E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0BC77D1FF4C93CBB034DAECC31AF5FC6 /* cupertino_native_better.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/cupertino_native_better/cupertino_native_better-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/cupertino_native_better/cupertino_native_better-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/cupertino_native_better/cupertino_native_better.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = cupertino_native_better;
+				PRODUCT_NAME = cupertino_native_better;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
 		};
 		8B5A46FF8D3C1289CDEE3BAFACABCD2A /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -2871,6 +3315,63 @@
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		940A40F20FCE4D52CCD30D9C48510429 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B703785507B22BAF0B800737429577EC /* Pods-Runner.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Runner/Pods-Runner.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
 			};
 			name = Release;
 		};
@@ -2978,18 +3479,48 @@
 		};
 		A85D76101C38C6B757CC0F668AC13A32 /* Profile */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2C6D8E10DD448D9AE9A92C40416856B1 /* CocoaLumberjack.release.xcconfig */;
+			baseConfigurationReference = 6E399DAD60D4A354E3091151831E60E5 /* integration_test.debug.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGNING_ALLOWED = NO;
-				CODE_SIGNING_IDENTITY = "-";
-				CODE_SIGNING_REQUIRED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CocoaLumberjack";
-				EXPANDED_CODE_SIGN_IDENTITY = "-";
-				IBSC_MODULE = CocoaLumberjack;
-				INFOPLIST_FILE = "Target Support Files/CocoaLumberjack/ResourceBundle-CocoaLumberjackPrivacy-CocoaLumberjack-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				PRODUCT_NAME = CocoaLumberjackPrivacy;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/integration_test/integration_test-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/integration_test/integration_test-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/integration_test/integration_test.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = integration_test;
+				PRODUCT_NAME = integration_test;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -3016,6 +3547,28 @@
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
+		};
+		BF3C1FF698DBC1F192AE0FAD10CECCDC /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2C6D8E10DD448D9AE9A92C40416856B1 /* CocoaLumberjack.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CocoaLumberjack";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = CocoaLumberjack;
+				INFOPLIST_FILE = "Target Support Files/CocoaLumberjack/ResourceBundle-CocoaLumberjackPrivacy-CocoaLumberjack-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_NAME = CocoaLumberjackPrivacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Profile;
 		};
 		CB8D7B192C027C078C035C78BF37DDA5 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -3128,9 +3681,17 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/SVGKit/SVGKit-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/SVGKit/SVGKit-Info.plist";
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/emirgunumdogdu/development/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -3172,47 +3733,6 @@
 			};
 			name = Profile;
 		};
-		EFD9BEAD244C4E3B381FE25AAF9E1E0F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 748C3BF6D24E8B8BEB55264F6214F981 /* CocoaLumberjack.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CODE_SIGNING_IDENTITY = "-";
-				CODE_SIGNING_REQUIRED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CocoaLumberjack";
-				EXPANDED_CODE_SIGN_IDENTITY = "-";
-				IBSC_MODULE = CocoaLumberjack;
-				INFOPLIST_FILE = "Target Support Files/CocoaLumberjack/ResourceBundle-CocoaLumberjackPrivacy-CocoaLumberjack-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				ONLY_ACTIVE_ARCH = NO;
-				PRODUCT_NAME = CocoaLumberjackPrivacy;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Debug;
-		};
-		F1196CC516EF5D34ED13121B022BB874 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2C6D8E10DD448D9AE9A92C40416856B1 /* CocoaLumberjack.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CODE_SIGNING_IDENTITY = "-";
-				CODE_SIGNING_REQUIRED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CocoaLumberjack";
-				EXPANDED_CODE_SIGN_IDENTITY = "-";
-				IBSC_MODULE = CocoaLumberjack;
-				INFOPLIST_FILE = "Target Support Files/CocoaLumberjack/ResourceBundle-CocoaLumberjackPrivacy-CocoaLumberjack-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				PRODUCT_NAME = CocoaLumberjackPrivacy;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -3242,16 +3762,6 @@
 				66AB2934750D40AD8076557987F1C242 /* Debug */,
 				ECADC3DA3CA35C50136F729EA9ECE827 /* Profile */,
 				B90F9ECA1CF6F4B009B3F630F29E5FEC /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		9AC17060728A34787BAF642F3F25D0CE /* Build configuration list for PBXNativeTarget "cupertino_native_better" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				30C12876DA31999C8B2CD4A737B3AC89 /* Debug */,
-				749CBFCF734C39367197DACBA3000734 /* Profile */,
-				CC0957F96146A2D182B407AED34C5022 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -3286,7 +3796,17 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E8CC45C5CC31AE7F4675E269BB55427C /* Build configuration list for PBXNativeTarget "CocoaLumberjack-CocoaLumberjackPrivacy" */ = {
+		FE617956E63C80B3DCC58E1D99EC1EF0 /* Build configuration list for PBXNativeTarget "CocoaLumberjack-CocoaLumberjackPrivacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				378C75C22F113F600DEB2F4EB47C4DE3 /* Debug */,
+				BF3C1FF698DBC1F192AE0FAD10CECCDC /* Profile */,
+				69388B192496D345BD3AAC60DF1D74C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF429E0C61817B5A1ECA252360B9F953 /* Build configuration list for PBXNativeTarget "Pods-Runner" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EFD9BEAD244C4E3B381FE25AAF9E1E0F /* Debug */,
